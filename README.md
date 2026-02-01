@@ -1,2 +1,2 @@
-# Airline-Project
-Airline-main
+# Airline
+This is a fullstack project
